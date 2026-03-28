@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ფილმების კოლექცია</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🎬 ფილმების კოლექცია</h1>
+
+    <form id="movie-form">
+      <input type="text" id="title" placeholder="ფილმის სახელი" required />
+      <input type="number" id="duration" placeholder="ხანგრძლივობა" required />
+      <input type="number" id="year" placeholder=" გამოშვების წელი" required />
+      <button type="submit">ფილმის დამატება</button>
+    </form>
+
+    <p id="loading">იტვირთება...</p>
+
+    <ul id="movie-list"></ul>
+
+    <script src="app.js"></script>
+  </body>
+</html>
